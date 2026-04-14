@@ -1,0 +1,81 @@
+:root {
+    --bg-page: #f0f5ff;
+    --bg-card: #ffffff;
+    --bg-input: #ffffff;
+    --bg-table-head: #1e3a5f;
+    --bg-row-hover: #eff6ff;
+    --bg-badge: #dbeafe;
+
+    --border: #cbd5e1;
+    --border-row: #e2e8f0;
+
+    --text-primary: #334155;
+    --text-secondary: #64748b;
+    --text-heading: #1e3a5f;
+    --text-muted: #94a3b8;
+    --text-badge: #1e40af;
+
+    --accent: #2563eb;
+    --accent-hover: #1d4ed8;
+    --accent-ring: rgba(37, 99, 235, 0.12);
+
+    --btn-cancel-bg: #f1f5f9;
+    --btn-cancel-text: #475569;
+    --btn-cancel-border: #cbd5e1;
+    --btn-cancel-hover: #e2e8f0;
+
+    --btn-delete-bg: #fee2e2;
+    --btn-delete-text: #dc2626;
+    --btn-delete-hover: #fecaca;
+
+    --shadow-card: 0 1px 6px rgba(0, 0, 0, 0.08);
+    --shadow-modal: 0 12px 40px rgba(0, 0, 0, 0.2);
+    --overlay-bg: rgba(15, 23, 42, 0.55);
+}
+
+:root.dark {
+    --bg-page: #0f172a;
+    --bg-card: #1e293b;
+    --bg-input: #334155;
+    --bg-table-head: #0f172a;
+    --bg-row-hover: #334155;
+    --bg-badge: #1e3a5f;
+
+    --border: #475569;
+    --border-row: #334155;
+
+    --text-primary: #e2e8f0;
+    --text-secondary: #94a3b8;
+    --text-heading: #93c5fd;
+    --text-muted: #64748b;
+    --text-badge: #93c5fd;
+
+    --accent: #3b82f6;
+    --accent-hover: #2563eb;
+    --accent-ring: rgba(59, 130, 246, 0.2);
+
+    --btn-cancel-bg: #334155;
+    --btn-cancel-text: #cbd5e1;
+    --btn-cancel-border: #475569;
+    --btn-cancel-hover: #475569;
+
+    --btn-delete-bg: #450a0a;
+    --btn-delete-text: #fca5a5;
+    --btn-delete-hover: #7f1d1d;
+
+    --shadow-card: 0 1px 6px rgba(0, 0, 0, 0.3);
+    --shadow-modal: 0 12px 40px rgba(0, 0, 0, 0.5);
+    --overlay-bg: rgba(0, 0, 0, 0.65);
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg-page);
+    color: var(--text-primary);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    transition: background 0.3s, color 0.3s;
+}
